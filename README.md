@@ -1,13 +1,5 @@
 # ♻️ Ekosystem Wrocław Calendar
 
-## Zmień subskrypcję kalendarza
-
-Kalendarze z tego repozytorium nie są już aktualizowane. Projekt jest teraz rozwijany jako [ekosystem-worker na Cloudflare Workers](https://github.com/lukdz/ekosystem-worker). Dotychczasowe subskrypcje nie przeniosą się automatycznie.
-
-1. [Otwórz konfigurator kalendarza](https://ekosystem-worker.lukedzwoniarek.workers.dev/) i wybierz adres oraz rodzaje odpadów.
-2. Dodaj nową subskrypcję za pomocą przycisku w konfiguratorze lub skopiuj adres URL do aplikacji kalendarza.
-3. Gdy zobaczysz nowe terminy odbioru, usuń starą subskrypcję z `raw.githubusercontent.com/lukdz/ekosystem-calendar/`.
-
 ## Switch to the new calendar
 
 The calendars in this archived repository no longer update. Development continues in [ekosystem-worker on Cloudflare Workers](https://github.com/lukdz/ekosystem-worker). Existing subscriptions won't transfer automatically.
