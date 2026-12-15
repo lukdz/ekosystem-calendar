@@ -1,4 +1,25 @@
-# ♻️ Ekosystem Wrocław Calendar (Privacy-Focused)
+# ♻️ Ekosystem Wrocław Calendar
+
+## Zmień subskrypcję kalendarza
+
+Kalendarze z tego repozytorium nie są już aktualizowane. Projekt jest teraz rozwijany jako [ekosystem-worker na Cloudflare Workers](https://github.com/lukdz/ekosystem-worker). Dotychczasowe subskrypcje nie przeniosą się automatycznie.
+
+1. [Otwórz konfigurator kalendarza](https://ekosystem-worker.lukedzwoniarek.workers.dev/) i wybierz adres oraz rodzaje odpadów.
+2. Dodaj nową subskrypcję za pomocą przycisku w konfiguratorze lub skopiuj adres URL do aplikacji kalendarza.
+3. Gdy zobaczysz nowe terminy odbioru, usuń starą subskrypcję z `raw.githubusercontent.com/lukdz/ekosystem-calendar/`.
+
+## Switch to the new calendar
+
+The calendars in this archived repository no longer update. Development continues in [ekosystem-worker on Cloudflare Workers](https://github.com/lukdz/ekosystem-worker). Existing subscriptions won't transfer automatically.
+
+1. [Open the calendar setup page](https://ekosystem-worker.lukedzwoniarek.workers.dev/) and select your address and waste types.
+2. Use a subscription button or copy the feed URL into your calendar app’s subscription settings.
+3. Once the new pickup dates appear, unsubscribe from the old feed whose URL starts with `https://raw.githubusercontent.com/lukdz/ekosystem-calendar/`.
+
+---
+
+<details>
+<summary>Original GitHub Actions setup guide for forks (archived)</summary>
 
 This project automatically scrapes the garbage collection schedule from [Ekosystem Wrocław](https://ekosystem.wroc.pl/gospodarowanie-odpadami/harmonogram-wywozu-odpadow/) and generates subscribable `.ics` (iCalendar) files for your calendar apps (Google Calendar, Apple Calendar, Outlook, etc.).
 
@@ -152,6 +173,8 @@ Once you complete these steps, the `.ics` calendar should populate right alongsi
 
 ## 🛠️ Modifying the Script
 If you want to change the notification behavior, look inside `generate_ical.py` at the `create_calendar` function. By default, it creates an "All Day" event and sets an alarm/reminder for **18:00 the evening before** collection day.
+
+</details>
 
 ## 📜 License
 This project is open-source. Feel free to use and modify it!
